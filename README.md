@@ -11,8 +11,6 @@ Left or Right!? - Running Game is a 3D endless runner game where you tap the scr
 
 **.Net**
 
-**A library that I cannot remember the name of ( for changing the colors of the road gradually. )**
-
 **Unity Assets**
 
 ## Google Play
